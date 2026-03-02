@@ -6,7 +6,10 @@ MakePlans is delivered by MakePlans AS (the provider), a company registered in N
 
 <h4>Pricing and billing</h4>
 
-Current prices for *the service* is available on the MakePlans website. All prices are stated without any applicable taxes. Access to *the account* is billed in advance and usage charges such as SMS is billed based on usage.
+Current prices for *the service* is available on the MakePlans website. All prices are stated without any applicable taxes.
+Access to *the account* is billed in advance on a monthly basis and includes usage charges such as SMS billed based on volume or access to certain features such as custom domain.
+
+*The provider* may adjust prices annually to account for inflation.
 
 *The service* cannot be resold without approval of *the provider*.
 
