@@ -2,11 +2,11 @@
 
 MakePlans (the service) is a hosted web-based application that makes it possible for an organisation (the client) to manage their appointments and offer online booking for their customers (end-customers). *The client* has access to their own account (the account) using a login by individual users (the user). Usage of *the service* is bound by the terms in this agreement.
 
-MakePlans is delivered by MakePlans AS (the provider), a company registered in Norway with registration number 817201342. This agreement is subjective to Norwegian law and the jurisdiction of the courts in Norway.
+MakePlans is delivered by MakePlans AS (the provider), a company registered in Norway with registration number 817201342. This agreement is subject to Norwegian law and the jurisdiction of the courts in Norway.
 
 <h4>Pricing and billing</h4>
 
-Current prices for *the service* is available on the MakePlans website. All prices are stated without any applicable taxes.
+Current prices for *the service* are available on the MakePlans website. All prices are stated without any applicable taxes.
 Access to *the account* is billed in advance on a monthly basis and includes usage charges such as SMS billed based on volume or access to certain features such as custom domain.
 
 *The provider* may adjust prices annually to account for inflation.
@@ -48,11 +48,11 @@ In addition to generic data processing and storage (such as database, web-server
 
 *The provider* will also collect behaviour information from *the user*, *the client* and *end-customers* when using *the service* such as page visits, cookies, and browser information. No data in *the account* is shared to third parties that are not necessary for delivering *the service*.
 
-*The provider* and third parties necessaries to deliver *the service* will store cookies in the browser of the *user* and *end-customer* for identification, settings, and security purposes.
+*The provider* and third parties necessary to deliver *the service* will store cookies in the browser of the *user* and *end-customer* for identification, settings, and security purposes.
 
 Data in *the account* can be stored after the account is deleted if required by law.
 
-*End-customers* can request data export and deletion by contacting *the client*. Data deletion is depending on applicable laws such as data retention requirements for financial and health data.
+*End-customers* can request data export and deletion by contacting *the client*. Data deletion depends on applicable laws such as data retention requirements for financial and health data.
 
 <h4>Service usage</h4>
 
