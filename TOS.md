@@ -31,13 +31,13 @@ All usage of *the service* must comply with laws in the country of *the client*.
 
 <h4>Cancellation</h4>
 
-*The client* can cancel *the account* at any time. No refunds are given. *The provider* can cancel the account at any time if *the client* is in breach of this agreement, otherwise a three months cancellation period applies.
+*The client* can cancel *the account* at any time. No refunds are given. *The provider* can cancel *the account* with immediate effect if *the client* is in breach of this agreement. Otherwise *the provider* must give three months notice before cancelling *the account*.
 
-Upon cancellation *the account* is deactivated. If requested by *the client* the data in *the account* can be erased.
+Upon cancellation *the account* is deactivated. Data in *the account* is erased within 90 days as set out in the [Data processing agreement](DPA.html).
 
 <h4>Liability</h4>
 
-*The provider* is not liable for any loss or damages based on usage of *the service*. *The service* is provided as is without any warranties.
+*The provider*'s liability for any loss or damages based on usage of *the service* is limited to the fees paid by *the client* in the preceding 12 months, except in cases of gross negligence or willful misconduct. *The service* is provided as is without any warranties.
 
 <h4>Force majeure</h4>
 
@@ -45,4 +45,4 @@ If *the provider* is unable to provide *the service* due to unforeseen events be
 
 <h4>Right to Amend</h4>
 
-*The provider* can change the terms of this agreement at any time. The current and applicable version of this agreement can be found on https://terms.makeplans.com. For major changes *the client* will be notified via email or within *the service*. If *the client* continues to use *the service* after the changes to the terms it shall be considered as acceptance to the current terms of service.
+*The provider* can change the terms of this agreement at any time. Changes to this agreement do not reduce *the client*'s rights to data ownership and export, or *the provider*'s obligations under the [Data processing agreement](DPA.html). The current and applicable version of this agreement can be found on https://terms.makeplans.com. For major changes *the client* will be notified via email or within *the service*. If *the client* continues to use *the service* after the changes to the terms it shall be considered as acceptance to the current terms of service.
