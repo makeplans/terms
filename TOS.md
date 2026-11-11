@@ -9,9 +9,10 @@ MakePlans is delivered by MakePlans AS (the provider), a company registered in N
 <h4>Pricing and billing</h4>
 
 Current prices for *the service* are available on the MakePlans website unless otherwise agreed with *the provider*. All prices are stated without any applicable taxes.
-Access to *the account* is billed in advance on a monthly basis based on number of resources, volume based charges, and usage of additional services.
-Volume charges includes, but not limited to, SMS, third party authentication, and payment processing fees from transactions.
-Additional services are for example custom domain, custom email/sms sender, and custom agreements.
+*The account* is billed in 30-day billing periods, starting from the date the subscription starts.
+The number of resources and additional services are billed in advance for each billing period. Additional services are for example custom domain, custom email/SMS sender, and custom agreements.
+Volume charges are billed after use. Volume charges include, but are not limited to, SMS and third party authentication such as BankID and ID-porten.
+Payment processing fees from transactions are deducted by the payment provider from each transaction. *The provider* may add its own fee to the payment processing fee, which is deducted in the same way.
 
 *The provider* may adjust prices annually to account for inflation.
 
