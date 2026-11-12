@@ -1,6 +1,6 @@
 <h1>Privacy policy for MakePlans</h1>
 
-Last updated: 2026-08-18
+Last updated: 2026-11-12
 
 Definitions (*the service*, *the client*, *the account*, *the user*, *end-customers*, *the provider*) are as set out in the [Terms of service](TOS.html).
 

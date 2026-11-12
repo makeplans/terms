@@ -1,6 +1,6 @@
 <h1>Terms of service for MakePlans</h1>
 
-Last updated: 2026-08-18
+Last updated: 2026-11-12
 
 MakePlans (the service) is a hosted web-based application that makes it possible for an organisation (the client) to manage their appointments and offer online booking for their customers (end-customers). *The client* has access to their own account (the account) using a login by individual users (the user). Usage of *the service* is bound by the terms in this agreement.
 
