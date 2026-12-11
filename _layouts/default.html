@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="icon" href="{{ '/assets/logo/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/literata/literata-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/nunito-sans/nunito-sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/tokens.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__brand" href="https://makeplans.com"><img src="{{ '/assets/logo/logo-white.svg' | relative_url }}" alt="MakePlans" width="175" height="28"></a>
+    <nav aria-label="Legal documents">
+      {% assign docs = "TOS.html|Terms of service,PRIVACY.html|Privacy policy,DPA.html|Data processing agreement" | split: "," %}
+      {% for doc in docs %}{% assign d = doc | split: "|" %}{% assign path = d[0] | prepend: '/' %}
+      <a href="{{ path | relative_url }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ d[1] }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="doc">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MakePlans AS · Oslo, Norway · Org. no. 817201342</p>
+      <p><a href="https://makeplans.com">makeplans.com</a> · <a href="https://makeplans.com/en/contact/">Contact us</a></p>
+    </div>
+  </footer>
+</body>
+</html>
